@@ -9,6 +9,7 @@ GitHubのメール通知を受信してDiscordに転送するCloudflare Worker�
 - Cloudflare Email WorkerでGitHubの通知メールを受信
 - メール内容をパースして通知の詳細（アバター、タイトル、メッセージ、URL、著者）を抽出
 - Discord Webhookで整形された通知を送信
+- メール認証メール（`[GitHub] Please verify your email address.`）は指定アドレスに転送（リンクをクリックする必要があるため）
 - SGMailからのメールは指定アドレスに転送
 - GitHub以外からのメールは拒否
 

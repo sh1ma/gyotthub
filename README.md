@@ -9,6 +9,7 @@ A Cloudflare Worker that receives GitHub email notifications and forwards them t
 - Receives GitHub notification emails via Cloudflare Email Workers
 - Parses email content and extracts notification details (avatar, title, message, URL, author)
 - Sends formatted notifications to Discord via Webhook
+- Forwards email verification emails (`[GitHub] Please verify your email address.`) to a specified address (requires clicking the link)
 - Forwards SGMail emails to a specified address
 - Rejects emails from non-GitHub sources
 
